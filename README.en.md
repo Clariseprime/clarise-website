@@ -11,7 +11,7 @@ all in a single Python file
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-2ea44f?style=flat-square)
 
-[简体中文](README.md) · [English](README.en.md)
+[简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Français](README.fr.md)
 
 </div>
 
