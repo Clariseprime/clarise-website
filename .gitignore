@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+tokens.json
+*.pem
+*.key
+.env
+status.json

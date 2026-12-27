@@ -1,0 +1,69 @@
+<div align="center">
+
+# ☁️ 云端小屋 · Clarise 个人网站
+
+**Clarise's Personal Website & Cluster Panel**
+
+一个人的数字小屋：个人主页 + 服务器集群面板 + 传话筒，全部装在一个 Python 文件里
+
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
+![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-2ea44f?style=flat-square)
+![License](https://img.shields.io/badge/Status-Personal%20Project-orange?style=flat-square)
+
+</div>
+
+---
+
+## ✨ 这是什么
+
+这是 Clarise 的个人网站全套源码。没有框架、没有构建步骤、没有第三方依赖——
+服务端是纯 Python 标准库，前端是服务端直出的单页应用。
+
+网站同时也是他的服务器集群面板：8 台分布在世界各地的机器（洛杉矶、新加坡、大阪、香港……）
+状态实时汇聚到一个页面上，像一间能俯瞰自己所有服务器的小屋。
+
+## 🏠 功能
+
+| 板块 | 说明 |
+|---|---|
+| **首页** | 杂志拼贴风主页、水面倒影、姐妹合照、农历日期 |
+| **服务器** | 3D 地球仪（可拖拽）+ 机器巡检 + 拓扑图 + 流量统计 |
+| **传话筒** | 多方留言板（主人与他的 AI 助手们） |
+| **双版本** | 访客版（免登录、服务端脱敏）/ 主人版（密码会话、完整数据） |
+| **液态玻璃** | 顶部胶囊导航可拖拽、果冻形变、FlClash 风格强减速动效 |
+
+## 🧭 架构
+
+```mermaid
+flowchart LR
+    A[采集机 collect.py<br/>每 60s 采集] -->|SSH 推送 status.json| B[网站服务器]
+    B --> C[panel_api.py<br/>渲染 + API]
+    C --> D[panel_tls.py<br/>TLS + 鉴权 + 双版本]
+    D --> E[访客版 / 主人版]
+```
+
+- `panel_api.py` — 核心：页面渲染、数据 API、全部前端（HTML/CSS/JS 内嵌）
+- `panel_tls.py` — TLS 入口：密码会话、访客脱敏、传话筒代理
+- `collect.py` — 采集端：机器状态、流量、任务、事件汇聚
+
+## 🚀 运行
+
+```bash
+# 准备 tokens.json（面板与传话筒的令牌，勿提交到仓库）
+python3 panel_tls.py
+```
+
+> 本仓库为个人项目源码公开版：服务器地址、令牌与私人数据已替换为占位符，
+> 直接运行需要按自己的环境补齐配置与数据源。
+
+## 🎨 设计
+
+- 液态玻璃材质 + 强减速曲线 `cubic-bezier(0.16, 1, 0.3, 1)`
+- 深浅双主题、移动端适配
+- 干净克制、温润松弛——私人数字空间，不是后台系统
+
+<div align="center">
+
+*鲸落于海，星沉于洲。这里是云端的小屋。* 🐳
+
+</div>
