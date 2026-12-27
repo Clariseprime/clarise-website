@@ -6,6 +6,8 @@
 
 一个人的数字小屋：个人主页 + 服务器集群面板 + 传话筒，全部装在一个 Python 文件里
 
+[简体中文](README.md) · [English](README.en.md)
+
 [![Release](https://img.shields.io/github/v/release/Clariseprime/clarise-website?style=flat-square&color=2ea44f)](https://github.com/Clariseprime/clarise-website/releases)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-2ea44f?style=flat-square)
