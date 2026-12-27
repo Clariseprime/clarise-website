@@ -4,7 +4,7 @@
 
 La cabane numérique d'une personne : page perso + panneau de cluster + babillard, dans un seul fichier Python
 
-[简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Français](README.fr.md)
+[简体中文](https://github.com/Clariseprime/clarise-website/blob/main/README.md#readme) · [English](https://github.com/Clariseprime/clarise-website/blob/main/README.en.md#readme) · [Español](https://github.com/Clariseprime/clarise-website/blob/main/README.es.md#readme) · [Português](https://github.com/Clariseprime/clarise-website/blob/main/README.pt.md#readme) · [Русский](https://github.com/Clariseprime/clarise-website/blob/main/README.ru.md#readme) · [Deutsch](https://github.com/Clariseprime/clarise-website/blob/main/README.de.md#readme) · [日本語](https://github.com/Clariseprime/clarise-website/blob/main/README.ja.md#readme) · [Français](https://github.com/Clariseprime/clarise-website/blob/main/README.fr.md#readme)
 
 [**⬇️ Versions**](https://github.com/Clariseprime/clarise-website/releases/latest)
 
@@ -26,4 +26,4 @@ Le code complet du site personnel de Clarise. Aucun framework ni dépendance : b
 
 ---
 
-> Full documentation: [简体中文](README.md) · [English](README.en.md)
+> Full documentation: [简体中文](https://github.com/Clariseprime/clarise-website/blob/main/README.md#readme) · [English](https://github.com/Clariseprime/clarise-website/blob/main/README.en.md#readme)
