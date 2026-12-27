@@ -24,6 +24,47 @@ Le code complet du site personnel de Clarise. Aucun framework ni dépendance : b
 - **Double mode** — invité (expurgé) / propriétaire (mot de passe)
 - **Verre liquide** — capsule déplaçable
 
----
+## 🧭 Architecture
 
-> Full documentation: [简体中文](https://github.com/Clariseprime/clarise-website/blob/main/README.md#readme) · [English](https://github.com/Clariseprime/clarise-website/blob/main/README.en.md#readme)
+```mermaid
+flowchart LR
+    A[collect.py<br/>toutes les 60 s] -->|status.json via SSH| B[Serveur web]
+    B --> C[panel_api.py<br/>rendu + API]
+    C --> D[panel_tls.py<br/>TLS + auth]
+    D --> E[Invité / Propriétaire]
+```
+
+- `panel_api.py` — cœur : rendu, API et tout le frontend intégré
+- `panel_tls.py` — entrée TLS : session, expurgation invité
+- `collect.py` — collecteur d'état des machines
+
+## 🚀 Exécuter
+
+```bash
+python3 panel_tls.py
+```
+
+> Édition publique : adresses, jetons et données privées sont des placeholders.
+
+## ❓ FAQ
+
+<details>
+<summary><b>Pourquoi sans framework ?</b></summary>
+
+Petit trafic, environnements changeants : la bibliothèque standard seule tourne sur toute machine avec Python, aujourd'hui et dans dix ans.
+</details>
+
+<details>
+<summary><b>Invité vs propriétaire ?</b></summary>
+
+L'invité sans connexion voit l'accueil et le globe expurgé ; le propriétaire avec mot de passe voit tout. Expurgation côté serveur.
+</details>
+
+## 🗺 Feuille de route
+
+- [x] Collage d'accueil et reflet
+- [x] Globe et panneau serveurs
+- [x] Double mode
+- [ ] Plus de sections invité
+- [ ] Gestes mobiles
+- [ ] Bilan annuel
