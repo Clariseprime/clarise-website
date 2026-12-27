@@ -6,9 +6,12 @@
 
 一个人的数字小屋：个人主页 + 服务器集群面板 + 传话筒，全部装在一个 Python 文件里
 
+[![Release](https://img.shields.io/github/v/release/Clariseprime/clarise-website?style=flat-square&color=2ea44f)](https://github.com/Clariseprime/clarise-website/releases)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-2ea44f?style=flat-square)
-![License](https://img.shields.io/badge/Status-Personal%20Project-orange?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Personal%20Project-orange?style=flat-square)
+
+[更新日志](CHANGELOG.md) · [贡献指南](CONTRIBUTING.md) · [报告问题](https://github.com/Clariseprime/clarise-website/issues)
 
 </div>
 
@@ -55,6 +58,35 @@ python3 panel_tls.py
 
 > 本仓库为个人项目源码公开版：服务器地址、令牌与私人数据已替换为占位符，
 > 直接运行需要按自己的环境补齐配置与数据源。
+
+## ❓ 常见问题
+
+<details>
+<summary><b>为什么不用框架？</b></summary>
+
+个人网站流量小、部署环境多变，纯标准库意味着任何一台机器装好 Python 就能跑，十年后也不会因为依赖烂掉而打不开。
+</details>
+
+<details>
+<summary><b>访客版和主人版有什么区别？</b></summary>
+
+访客版免登录，只能看首页与脱敏后的服务器地球；主人版密码会话，完整数据与全部板块。脱敏在服务端完成，不是前端隐藏。
+</details>
+
+<details>
+<summary><b>能直接拿去部署吗？</b></summary>
+
+可以参考架构，但数据源、机器清单与令牌都是个人配置，需要按自己的环境改 `collect.py` 与配置后使用。
+</details>
+
+## 🗺 路线图
+
+- [x] 首页杂志拼贴与水面倒影
+- [x] 服务器地球与巡检
+- [x] 访客/主人双版本
+- [ ] 访客版更多板块
+- [ ] 移动端手势优化
+- [ ] 年度回顾页面
 
 ## 🎨 设计
 
