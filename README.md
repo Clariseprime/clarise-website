@@ -11,13 +11,16 @@
 [![Release](https://img.shields.io/github/v/release/Clariseprime/clarise-website?style=flat-square&color=2ea44f)](https://github.com/Clariseprime/clarise-website/releases)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-2ea44f?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Personal%20Project-orange?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Personal%20Project-E8833A?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 [更新日志](CHANGELOG.md) · [贡献指南](CONTRIBUTING.md) · [报告问题](https://github.com/Clariseprime/clarise-website/issues)
 
 </div>
 
 ---
+
+[功能](#-功能) · [架构](#-架构) · [运行](#-运行) · [常见问题](#-常见问题) · [路线图](#-路线图) · [设计](#-设计)
 
 ## ✨ 这是什么
 
